@@ -49,8 +49,38 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 243,
+  "stars": 428,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-01"
+  "seenAt": "2026-12-02"
+ },
+ {
+  "repo": "LeonHauck/ArtExtreme",
+  "stars": 0,
+  "desc": "App de agendamento para o estúdio de tatuagem ArtExtreme , com simulador de orçamento em um corpo 3D interativo.",
+  "seenAt": "2026-12-02"
+ },
+ {
+  "repo": "prajvis/pArtex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-02"
+ },
+ {
+  "repo": "dougefresher/artext",
+  "stars": 0,
+  "desc": "a good guy with a g u n",
+  "seenAt": "2026-12-02"
+ },
+ {
+  "repo": "lemfraust/artext",
+  "stars": 0,
+  "desc": "Structured text styling and formatting with extensible rendering",
+  "seenAt": "2026-12-02"
+ },
+ {
+  "repo": "ericjuta/artexpot-rs",
+  "stars": 3,
+  "desc": "Formally verified Rust defensive deception stack and self-hosted web Shield (TLA+ / everystate)",
+  "seenAt": "2026-12-02"
  }
 ]
