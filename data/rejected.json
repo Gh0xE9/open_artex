@@ -49,9 +49,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1364,
+  "stars": 1394,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "LeonHauck/ArtExtreme",
@@ -81,7 +81,7 @@
   "repo": "ericjuta/artexpot-rs",
   "stars": 5,
   "desc": "Formally verified Rust defensive deception stack and self-hosted web Shield (TLA+ / everystate)",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "0xnookie/artexpot",
@@ -93,7 +93,7 @@
   "repo": "Emansecio/ArtexV2",
   "stars": 0,
   "desc": "Versao Alternativa Otimizada para economia de Tokens",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "rbc33/ArtexClient",
@@ -105,7 +105,7 @@
   "repo": "Prithvi-SK/ArtExperience",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "o-cassad0r/artextest",
@@ -135,30 +135,36 @@
   "repo": "artex-software/wasp",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "Hezron16/ArtExamReviewer",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "daoanh123/artexx",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "YWYT9698/TEAMFORCE-ARTEX1",
   "stars": 0,
   "desc": "TeamInternal AI-Powered Penetration Testing Platform",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
  },
  {
   "repo": "arojasurru1/ArtExplorer_RojasUrrutiaAitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-10"
+  "seenAt": "2026-12-11"
+ },
+ {
+  "repo": "stak-k/ArtExplorer",
+  "stars": 0,
+  "desc": "An art discovery and personal gallery web application",
+  "seenAt": "2026-12-11"
  }
 ]
