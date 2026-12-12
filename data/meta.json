@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11",
+  "syncedAt": "2026-12-12",
   "upstream": "BaaRai/ARTEX",
   "queries": [
     "artex in:name,description",
@@ -8,7 +8,7 @@
     "forks BaaRai/ARTEX",
     "forks RuoJi6/ARTEX"
   ],
-  "total": 270,
-  "forks": 226,
-  "stars": 58861
+  "total": 274,
+  "forks": 229,
+  "stars": 60173
 }
