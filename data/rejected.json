@@ -49,9 +49,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1504,
+  "stars": 1525,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-15"
+  "seenAt": "2026-12-16"
  },
  {
   "repo": "LeonHauck/ArtExtreme",
@@ -147,7 +147,7 @@
   "repo": "daoanh123/artexx",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-15"
+  "seenAt": "2026-12-16"
  },
  {
   "repo": "YWYT9698/TEAMFORCE-ARTEX1",
@@ -164,8 +164,8 @@
  {
   "repo": "stak-k/ArtExplorer",
   "stars": 0,
-  "desc": "An art discovery and personal gallery web application",
-  "seenAt": "2026-12-15"
+  "desc": "An art discovery web application where users can discover artworks and add their favorites to community galleries. ",
+  "seenAt": "2026-12-16"
  },
  {
   "repo": "artex-fa99983963d4/funky-fork",
@@ -195,7 +195,7 @@
   "repo": "eliafurl/ArtExhibitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-15"
+  "seenAt": "2026-12-16"
  },
  {
   "repo": "nextzeroinc/ArtexPot",
@@ -207,12 +207,36 @@
   "repo": "alicetin1905-ux/artexGS1905",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-15"
+  "seenAt": "2026-12-16"
  },
  {
   "repo": "yjain146/Artexpo",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-15"
+  "seenAt": "2026-12-16"
+ },
+ {
+  "repo": "leelsey-labs/artexboard",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-16"
+ },
+ {
+  "repo": "Dimitrof04/ArtexExplorerCli",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-16"
+ },
+ {
+  "repo": "Vesperovski/ARTextBenchmark",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-16"
+ },
+ {
+  "repo": "madneal/artext",
+  "stars": 1,
+  "desc": "It is the the reading notes of the method of programming",
+  "seenAt": "2026-12-16"
  }
 ]
