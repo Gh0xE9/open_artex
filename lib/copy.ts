@@ -65,6 +65,13 @@ const en = {
       post: " — only a note that we noticed you.",
     },
     note: "Scope: public GitHub repositories whose name, description, or topics mention ARTEX — derivatives, mirrors, defensive research, tooling. Every field is quoted from the repository itself; descriptions written in Chinese are shown in English translation on this side, never rewritten. Nothing is independently verified, and no source code is hosted here.",
+    lineage: {
+      pre: "Lineage: ARTEX is itself a derivative — it grew out of the Cairn framework (oritera/Cairn, AGPL-3.0). Cairn's own derivatives are watched the same way: ",
+      forks: "fork network",
+      mid: " · ",
+      search: "GitHub search",
+      post: ".",
+    },
   },
 
   sealPanel: {
@@ -165,11 +172,12 @@ const en = {
     },
     upstreamTitle: "About upstream",
     upstream:
-      "ARTEX was released by Autumn-27 under AGPL-3.0; the upstream repository was deleted from GitHub in October 2026. This site hosts and distributes no source code — it only indexes public links.",
+      "ARTEX was released by Autumn-27 under AGPL-3.0; the upstream repository was deleted from GitHub in October 2026. ARTEX itself was built on the Cairn framework (oritera/Cairn, AGPL-3.0), and its derivatives are watched on the Cairn fork network. This site hosts and distributes no source code — it only indexes public links.",
     indexTitle: "Index",
     guide: "PR.md · submission guide",
     rules: "Rules and tiers",
     mirror: "Upstream mirror BaaRai/ARTEX",
+    cairn: "Cairn framework · upstream of ARTEX",
   },
 
   cert: {
@@ -214,7 +222,7 @@ const en = {
     desc: "A public registration convention for ARTEX-derived projects: what counts, how it is tiered, how it is numbered, how it gets corrected.",
     s1: {
       title: "1. What this is",
-      p1: "ARTEX won the 2026 Baidu \"agent+\" attack-and-defense challenge: an autonomous penetration-testing system driven by a multi-agent LLM stack, released under AGPL-3.0. In October 2026 the upstream repository `Autumn-27/ARTEX` was deleted from GitHub, leaving the public source frozen around v0.3.15.",
+      p1: "ARTEX won the 2026 Baidu \"agent+\" attack-and-defense challenge: an autonomous penetration-testing system driven by a multi-agent LLM stack, released under AGPL-3.0. In October 2026 the upstream repository `Autumn-27/ARTEX` was deleted from GitHub, leaving the public source frozen around v0.3.15. ARTEX is itself a derivative: it grew out of the Cairn framework `oritera/Cairn` (AGPL-3.0), which is why Cairn\u2019s own forks are watched alongside it.",
       p2: "The source did not vanish. It kept spreading through forks, dumps, mirrors, translations (Chinese, English, Korean, Japanese), reskins and weaponized builds, growing into hundreds of repositories within weeks. Some are backups. Some became somebody's product. Some are used for \"red-team exercises\" nobody authorized.",
       p3: {
         pre: "This site does three things: ",
@@ -306,6 +314,7 @@ const en = {
     upstream: "Upstream:",
     upstreamMirror: "BaaRai/ARTEX (English distribution, AGPL-3.0)",
     upstreamMaintained: "RuoJi6/ARTEX (maintained branch)",
+    upstreamCairn: "oritera/Cairn (framework, AGPL-3.0)",
   },
 
   notFound: {
@@ -379,6 +388,13 @@ const zh: Copy = {
       post: "，只代表我们看见你。",
     },
     note: "收录口径：仓库名、简介或话题涉及 ARTEX 的公开 GitHub 仓库，含二开、镜像备份、防御检测与周边工具。全部字段取自仓库自述；中文简介在英文页面显示英译，不做改写，原文仍保留在中文页面。本站不做二次核验，也不托管任何源码。",
+    lineage: {
+      pre: "血统：ARTEX 本身也是二开——它由 Cairn 框架（oritera/Cairn，AGPL-3.0）衍变而来。同样的二开在上游照样发生，Cairn 的二开也在盯着：",
+      forks: "fork 网络",
+      mid: " · ",
+      search: "GitHub 搜索",
+      post: "。",
+    },
   },
 
   sealPanel: {
@@ -479,11 +495,12 @@ const zh: Copy = {
     },
     upstreamTitle: "关于上游",
     upstream:
-      "ARTEX 由 Autumn-27 以 AGPL-3.0 发布，上游仓库已于 2026 年 10 月从 GitHub 删除。本站不托管、不分发任何源码，仅索引公开链接。",
+      "ARTEX 由 Autumn-27 以 AGPL-3.0 发布，上游仓库已于 2026 年 10 月从 GitHub 删除。ARTEX 本身由 Cairn 框架（oritera/Cairn，AGPL-3.0）衍变而来，其 fork 与二开同样在监控范围内。本站不托管、不分发任何源码，仅索引公开链接。",
     indexTitle: "目录",
     guide: "PR.md · 提交规范",
     rules: "认证规则与分级",
     mirror: "上游镜像 BaaRai/ARTEX",
+    cairn: "Cairn 框架 · ARTEX 的上游",
   },
 
   cert: {
@@ -528,7 +545,7 @@ const zh: Copy = {
     desc: "一份关于“ARTEX 衍生项目”的公开登记约定：怎么算、怎么分级、怎么编号、怎么更正。",
     s1: {
       title: "一、这是什么",
-      p1: "ARTEX 是 2026 年百度“agent+”攻防挑战赛的冠军项目，一套由 LLM 多智能体驱动的自主渗透测试系统，以 AGPL-3.0 开源。2026 年 10 月，上游仓库 `Autumn-27/ARTEX` 从 GitHub 删除，公开源码停在 v0.3.15 前后。",
+      p1: "ARTEX 是 2026 年百度“agent+”攻防挑战赛的冠军项目，一套由 LLM 多智能体驱动的自主渗透测试系统，以 AGPL-3.0 开源。2026 年 10 月，上游仓库 `Autumn-27/ARTEX` 从 GitHub 删除，公开源码停在 v0.3.15 前后。ARTEX 本身也是二开：它由 Cairn 框架 `oritera/Cairn`（AGPL-3.0）衍变而来，所以 Cairn 自身的 fork 与二开也一并盯着。",
       p2: "源码没有消失。它以 fork、转存、镜像、汉化、英化、韩化、换肤、加装武器库的方式继续扩散，在几周内长出上百个仓库。其中一部分只是备份，一部分被改成了自己的产品，还有一部分被拿去做了没有授权前提的“攻防演练”。",
       p3: {
         pre: "本站做三件事：",
@@ -604,6 +621,7 @@ const zh: Copy = {
     upstream: "上游项目：",
     upstreamMirror: "BaaRai/ARTEX（英文发行，AGPL-3.0）",
     upstreamMaintained: "RuoJi6/ARTEX（持续维护分支）",
+    upstreamCairn: "oritera/Cairn（框架，AGPL-3.0）",
   },
 
   notFound: {

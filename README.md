@@ -11,11 +11,12 @@ circulates as v0.3.15 across dozens of repositories, renamed, reskinned and weap
 catalogues every public copy we could find and grades each one Ⅰ–Ⅴ by how far it drifted from the
 original.
 
-- **Registry**: 261 repositories, 199 derivatives, 30k+ stars (snapshot 2026-11-22)
+- **Registry**: 276 repositories, 229 derivatives, 68k+ stars (snapshot 2026-12-17)
 - **Certificate pages**: one number, one SVG badge, one quotable description per entry
 - **Community submissions**: `data/submissions/*.json` + PR, numbered on merge
 - **Stack**: Next.js 16 (App Router) · React 19 · TypeScript · no UI dependencies · plain CSS
 - **Languages**: English by default, Chinese one click away (`EN / 中文` in the header)
+- **Lineage**: ARTEX is itself a derivative — it grew out of the Cairn framework ([oritera/Cairn](https://github.com/oritera/Cairn), AGPL-3.0). Cairn's own derivatives are watched via its [fork network](https://github.com/oritera/Cairn/forks) and [GitHub search](https://github.com/search?q=%22oritera%2FCairn%22&type=repositories&s=updated&o=desc).
 
 ## Run it
 

@@ -9,6 +9,10 @@ import type { Repo } from "@/lib/data";
 import { TIERS } from "@/lib/taxonomy";
 
 const REPO = "https://github.com/Gh0xE9/open_artex";
+const CAIRN = "https://github.com/oritera/Cairn";
+const CAIRN_FORKS = "https://github.com/oritera/Cairn/forks";
+const CAIRN_SEARCH =
+  "https://github.com/search?q=%22oritera%2FCairn%22&type=repositories&s=updated&o=desc";
 
 export type HomeData = {
   total: number;
@@ -43,6 +47,17 @@ export function HomeView({ data, repos }: { data: HomeData; repos: Repo[] }) {
                 <Seg s={c.hero.lead2} />
               </p>
               <p className="hero-note">{c.hero.note}</p>
+              <p className="hero-note hero-lineage">
+                {c.hero.lineage.pre}
+                <a href={CAIRN_FORKS} target="_blank" rel="noreferrer">
+                  {c.hero.lineage.forks}
+                </a>
+                {c.hero.lineage.mid}
+                <a href={CAIRN_SEARCH} target="_blank" rel="noreferrer">
+                  {c.hero.lineage.search}
+                </a>
+                {c.hero.lineage.post}
+              </p>
             </div>
 
             <aside className="seal-panel">

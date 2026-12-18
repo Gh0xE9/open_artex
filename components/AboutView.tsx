@@ -148,6 +148,10 @@ export function AboutView({ data }: { data: AboutData }) {
           ·{" "}
           <a href="https://github.com/RuoJi6/ARTEX" target="_blank" rel="noreferrer">
             {a.upstreamMaintained}
+          </a>{" "}
+          ·{" "}
+          <a href="https://github.com/oritera/Cairn" target="_blank" rel="noreferrer">
+            {a.upstreamCairn}
           </a>
         </p>
       </div>

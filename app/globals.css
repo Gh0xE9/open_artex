@@ -311,6 +311,17 @@ h1.hero-title {
   border-top: 1px solid var(--line);
 }
 
+.hero-note + .hero-note {
+  margin-top: 10px;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.hero-note a {
+  color: var(--seal);
+  border-bottom: 1px solid #dcc3bd;
+}
+
 /* seal panel */
 
 .seal-panel {

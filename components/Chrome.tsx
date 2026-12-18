@@ -94,6 +94,10 @@ export function SiteFooter() {
           <a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noreferrer">
             {c.footer.mirror}
           </a>
+          <br />
+          <a href="https://github.com/oritera/Cairn" target="_blank" rel="noreferrer">
+            {c.footer.cairn}
+          </a>
         </div>
       </div>
     </footer>
