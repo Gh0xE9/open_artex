@@ -56,6 +56,7 @@ Path: `data/submissions/<owner>--<repo>.json` (e.g. `Xiao1an--ARTEX-God.json`; l
 {
   "repo": "Xiao1an/ARTEX-God",
   "url": "https://github.com/Xiao1an/ARTEX-God",
+  "family": "artex",
   "kind": "fork",
   "tier": 3,
   "desc": "ARTEX二开增强版-优化敏感操作拦截，增加一键getshell、长链路后渗透、内网横向、逻辑漏洞增强、卫星等IOT协议测试适配等...",
@@ -72,6 +73,7 @@ Path: `data/submissions/<owner>--<repo>.json` (e.g. `Xiao1an--ARTEX-God.json`; l
 | --- | --- | --- | --- |
 | `repo` | ✅ | string | `owner/repo`, must be a real public GitHub repository |
 | `url` | ✅ | string | Full URL, must match `repo` |
+| `family` | optional | enum | `artex` (default) or `cairn` — which upstream it derives from. `cairn` entries get `CAIRN-2K` numbers |
 | `kind` | ✅ | enum | `fork` / `upstream` / `distribution` / `mirror` / `defense` / `tool` |
 | `tier` | `fork` only | 1–5 | see below; 0 or omit for other kinds |
 | `desc` | recommended | string | **The repository's own description, verbatim.** Do not polish, translate or editorialize |
@@ -257,6 +259,7 @@ PR 标题格式：
 {
   "repo": "Xiao1an/ARTEX-God",
   "url": "https://github.com/Xiao1an/ARTEX-God",
+  "family": "artex",
   "kind": "fork",
   "tier": 3,
   "desc": "ARTEX二开增强版-优化敏感操作拦截，增加一键getshell、长链路后渗透、内网横向、逻辑漏洞增强、卫星等IOT协议测试适配等...",
@@ -273,6 +276,7 @@ PR 标题格式：
 | --- | --- | --- | --- |
 | `repo` | ✅ | string | `owner/repo`，必须是 GitHub 上真实存在的公开仓库 |
 | `url` | ✅ | string | 仓库完整地址，须与 `repo` 一致 |
+| `family` | 可选 | enum | `artex`（默认）或 `cairn`，表示属于哪个上游谱系；`cairn` 条目分配 `CAIRN-2K` 编号 |
 | `kind` | ✅ | enum | `fork` / `upstream` / `distribution` / `mirror` / `defense` / `tool` |
 | `tier` | 仅 `fork` | 1–5 | 认证等级，见下表；其它类型填 0 或不填 |
 | `desc` | 建议 | string | **仓库自己的简介原文**，不要润色、不要翻译、不要加评价 |

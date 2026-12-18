@@ -7,7 +7,7 @@ import { TIERS } from "@/lib/taxonomy";
 export const metadata: Metadata = {
   title: "Rules",
   description:
-    "How ARTEX derivatives are catalogued, tiered Ⅰ–Ⅴ, numbered and corrected. An unofficial, satirical registry kept for entertainment and archival purposes.",
+    "How ARTEX and Cairn derivatives are catalogued, tiered Ⅰ–Ⅴ, numbered and corrected. An unofficial, satirical registry kept for entertainment and archival purposes.",
   alternates: { canonical: `${SITE_URL}/about` },
 };
 

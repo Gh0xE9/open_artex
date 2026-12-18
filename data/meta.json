@@ -1,14 +1,21 @@
 {
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-18",
   "upstream": "BaaRai/ARTEX",
   "queries": [
     "artex in:name,description",
     "artex in:name",
     "ARTEX 二开",
+    "\"oritera/Cairn\" fork:true",
     "forks BaaRai/ARTEX",
-    "forks RuoJi6/ARTEX"
+    "forks RuoJi6/ARTEX",
+    "forks oritera/Cairn",
+    "repo oritera/Cairn"
   ],
-  "total": 276,
-  "forks": 229,
-  "stars": 68090
+  "total": 358,
+  "forks": 305,
+  "stars": 76777,
+  "families": {
+    "artex": 301,
+    "cairn": 57
+  }
 }

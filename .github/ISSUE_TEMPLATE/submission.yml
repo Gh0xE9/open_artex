@@ -22,10 +22,20 @@ body:
         - Primary distribution (distribution)
     validations:
       required: true
+  - type: dropdown
+    id: lineage
+    attributes:
+      label: Lineage
+      description: Which upstream is it derived from? Leave as ARTEX if unsure.
+      options:
+        - ARTEX (default)
+        - Cairn (oritera/Cairn)
+    validations:
+      required: false
   - type: textarea
     id: why
     attributes:
-      label: Why it counts as ARTEX-related
+      label: Why it counts as a derivative
       description: Link to the evidence — a README passage, a commit, a release note, all fine
     validations:
       required: true

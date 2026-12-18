@@ -40,6 +40,11 @@ const en = {
     index: "Index",
   } satisfies Record<Kind, string>,
 
+  families: {
+    artex: "ARTEX lineage",
+    cairn: "Cairn lineage",
+  },
+
   tiers: [
     { label: "Copy", desc: "Re-uploaded as-is, or with trivial edits. Upstream shape intact." },
     { label: "Reskin", desc: "Renamed, re-themed, re-translated. Same machinery underneath." },
@@ -64,13 +69,13 @@ const en = {
       strong: "A certificate is not an endorsement",
       post: " — only a note that we noticed you.",
     },
-    note: "Scope: public GitHub repositories whose name, description, or topics mention ARTEX — derivatives, mirrors, defensive research, tooling. Every field is quoted from the repository itself; descriptions written in Chinese are shown in English translation on this side, never rewritten. Nothing is independently verified, and no source code is hosted here.",
+    note: "Scope: public GitHub repositories in the ARTEX lineage — ARTEX derivatives, mirrors, defensive research and tooling, plus forks and derivatives of its upstream framework Cairn (oritera/Cairn). Every field is quoted from the repository itself; descriptions written in Chinese are shown in English translation on this side, never rewritten. Nothing is independently verified, and no source code is hosted here.",
     lineage: {
-      pre: "Lineage: ARTEX is itself a derivative — it grew out of the Cairn framework (oritera/Cairn, AGPL-3.0). Cairn's own derivatives are watched the same way: ",
+      pre: "Lineage: ARTEX is itself a derivative — it grew out of the Cairn framework (oritera/Cairn, AGPL-3.0). Cairn's own forks and derivatives are catalogued in this ledger under CAIRN-2K numbers: ",
       forks: "fork network",
       mid: " · ",
       search: "GitHub search",
-      post: ".",
+      post: (n: number) => ` (${n} registered so far).`,
     },
   },
 
@@ -121,6 +126,7 @@ const en = {
     filters: {
       all: "All",
       fork: "Derivatives",
+      cairn: "Cairn derivatives",
       core: "Upstream / distro",
       mirror: "Mirrors",
       defense: "Defense",
@@ -152,7 +158,7 @@ const en = {
   cta: {
     kicker: "Submission / 02",
     title: "Missing one? Give it a number.",
-    body: "Any derivative built on ARTEX source can be submitted — including your own. Add one JSON entry, open a pull request. Once merged it gets a number and an embeddable SVG badge.",
+    body: "Any derivative in the lineage — ARTEX or Cairn — can be submitted, including your own. Add one JSON entry, open a pull request. Once merged it gets a number and an embeddable SVG badge.",
     btnGuide: "Read PR.md",
     btnPr: "Open a PR on GitHub",
     steps: [
@@ -172,7 +178,7 @@ const en = {
     },
     upstreamTitle: "About upstream",
     upstream:
-      "ARTEX was released by Autumn-27 under AGPL-3.0; the upstream repository was deleted from GitHub in October 2026. ARTEX itself was built on the Cairn framework (oritera/Cairn, AGPL-3.0), and its derivatives are watched on the Cairn fork network. This site hosts and distributes no source code — it only indexes public links.",
+      "ARTEX was released by Autumn-27 under AGPL-3.0; the upstream repository was deleted from GitHub in October 2026. ARTEX itself was built on the Cairn framework (oritera/Cairn, AGPL-3.0); its forks and derivatives are registered in this ledger under CAIRN-2K numbers. This site hosts and distributes no source code — it only indexes public links.",
     indexTitle: "Index",
     guide: "PR.md · submission guide",
     rules: "Rules and tiers",
@@ -189,6 +195,7 @@ const en = {
     translated: "Translated from the repository's original description.",
     noteLabel: "Note",
     type: "Type",
+    family: "Lineage",
     tier: "Tier",
     license: "Licence",
     owner: "Owner",
@@ -219,10 +226,10 @@ const en = {
     crumb: "Rules",
     kicker: "Charter / v1.0",
     title: "Rules",
-    desc: "A public registration convention for ARTEX-derived projects: what counts, how it is tiered, how it is numbered, how it gets corrected.",
+    desc: "A public registration convention for the ARTEX lineage: what counts, how it is tiered, how it is numbered, how it gets corrected.",
     s1: {
       title: "1. What this is",
-      p1: "ARTEX won the 2026 Baidu \"agent+\" attack-and-defense challenge: an autonomous penetration-testing system driven by a multi-agent LLM stack, released under AGPL-3.0. In October 2026 the upstream repository `Autumn-27/ARTEX` was deleted from GitHub, leaving the public source frozen around v0.3.15. ARTEX is itself a derivative: it grew out of the Cairn framework `oritera/Cairn` (AGPL-3.0), which is why Cairn\u2019s own forks are watched alongside it.",
+      p1: "ARTEX won the 2026 Baidu \"agent+\" attack-and-defense challenge: an autonomous penetration-testing system driven by a multi-agent LLM stack, released under AGPL-3.0. In October 2026 the upstream repository `Autumn-27/ARTEX` was deleted from GitHub, leaving the public source frozen around v0.3.15. ARTEX is itself a derivative: it grew out of the Cairn framework `oritera/Cairn` (AGPL-3.0), which is why Cairn\u2019s own forks and derivatives are registered in the same ledger under `CAIRN-2K` numbers.",
       p2: "The source did not vanish. It kept spreading through forks, dumps, mirrors, translations (Chinese, English, Korean, Japanese), reskins and weaponized builds, growing into hundreds of repositories within weeks. Some are backups. Some became somebody's product. Some are used for \"red-team exercises\" nobody authorized.",
       p3: {
         pre: "This site does three things: ",
@@ -252,6 +259,10 @@ const en = {
           text: "Name, description or README indicates modification of ARTEX — renames, reskins, feature additions, rebuilds, productization.",
         },
         {
+          label: "Cairn derivatives",
+          text: "Forks of oritera/Cairn and repositories that declare a Cairn basis. Numbered in the separate CAIRN-2K series, tiered by the same rules.",
+        },
+        {
           label: "Mirrors",
           text: "Unmodified or re-uploaded copies, kept to trace where the source went after the takedown.",
         },
@@ -273,7 +284,7 @@ const en = {
     s4: {
       title: "4. Numbering",
       p1: {
-        pre: "Numbers look like `ARTEX-2K-0042`. `2K` is a pun on 二开 (èrkāi, \"secondary development\"); `0042` is the registration index. Indices were assigned once, in descending star order at intake, and never change afterwards. A number stays with its repository; if a repository is removed, the number is retired, not reused.",
+        pre: "Numbers look like `ARTEX-2K-0042`. `2K` is a pun on 二开 (èrkāi, \"secondary development\"); `0042` is the registration index. Indices were assigned once, in descending star order at intake, and never change afterwards. A number stays with its repository; if a repository is removed, the number is retired, not reused. Cairn derivatives use a separate `CAIRN-2K-####` series with the same rules.",
       },
       p2: (date: string) =>
         `Stars, forks and timestamps come from the GitHub API, last synced ${date}. The snapshot lives in \`data/repos.json\` and can be refreshed with \`npm run sync\` (needs \`GITHUB_TOKEN\`).`,
@@ -363,6 +374,11 @@ const zh: Copy = {
     index: "收录站",
   },
 
+  families: {
+    artex: "ARTEX 谱系",
+    cairn: "Cairn 谱系",
+  },
+
   tiers: [
     { label: "搬运", desc: "原样转存或仅做极少量改动，几乎保留上游原貌。" },
     { label: "换皮", desc: "改名、换界面、换主题、换语言，功能主体不变。" },
@@ -387,13 +403,13 @@ const zh: Copy = {
       strong: "认证不代表认可",
       post: "，只代表我们看见你。",
     },
-    note: "收录口径：仓库名、简介或话题涉及 ARTEX 的公开 GitHub 仓库，含二开、镜像备份、防御检测与周边工具。全部字段取自仓库自述；中文简介在英文页面显示英译，不做改写，原文仍保留在中文页面。本站不做二次核验，也不托管任何源码。",
+    note: "收录口径：ARTEX 谱系下的公开 GitHub 仓库——ARTEX 的二开、镜像备份、防御检测与周边工具，以及其上游框架 Cairn（oritera/Cairn）的 fork 与二开。全部字段取自仓库自述；中文简介在英文页面显示英译，不做改写，原文仍保留在中文页面。本站不做二次核验，也不托管任何源码。",
     lineage: {
-      pre: "血统：ARTEX 本身也是二开——它由 Cairn 框架（oritera/Cairn，AGPL-3.0）衍变而来。同样的二开在上游照样发生，Cairn 的二开也在盯着：",
+      pre: "血统：ARTEX 本身也是二开——它由 Cairn 框架（oritera/Cairn，AGPL-3.0）衍变而来。Cairn 自己的 fork 与二开也登记在同一本册子里，使用 CAIRN-2K 编号：",
       forks: "fork 网络",
       mid: " · ",
       search: "GitHub 搜索",
-      post: "。",
+      post: (n: number) => `（目前已登记 ${n} 条）。`,
     },
   },
 
@@ -444,6 +460,7 @@ const zh: Copy = {
     filters: {
       all: "全部",
       fork: "二开",
+      cairn: "Cairn 二开",
       core: "上游 / 发行",
       mirror: "备份镜像",
       defense: "防御研究",
@@ -475,7 +492,7 @@ const zh: Copy = {
   cta: {
     kicker: "Submission / 02",
     title: "漏了一个？给它一个编号。",
-    body: "任何基于 ARTEX 源码的二次开发项目都可以提交——包括你自己的。只需在仓库里新增一个 JSON 条目，提一个 PR。合并后自动分配认证编号，并生成一枚可嵌入的 SVG 徽章。",
+    body: "任何 ARTEX 或 Cairn 谱系下的二次开发项目都可以提交——包括你自己的。只需在仓库里新增一个 JSON 条目，提一个 PR。合并后自动分配认证编号，并生成一枚可嵌入的 SVG 徽章。",
     btnGuide: "阅读 PR.md",
     btnPr: "去 GitHub 提 PR",
     steps: [
@@ -495,7 +512,7 @@ const zh: Copy = {
     },
     upstreamTitle: "关于上游",
     upstream:
-      "ARTEX 由 Autumn-27 以 AGPL-3.0 发布，上游仓库已于 2026 年 10 月从 GitHub 删除。ARTEX 本身由 Cairn 框架（oritera/Cairn，AGPL-3.0）衍变而来，其 fork 与二开同样在监控范围内。本站不托管、不分发任何源码，仅索引公开链接。",
+      "ARTEX 由 Autumn-27 以 AGPL-3.0 发布，上游仓库已于 2026 年 10 月从 GitHub 删除。ARTEX 本身由 Cairn 框架（oritera/Cairn，AGPL-3.0）衍变而来，其 fork 与二开也按 CAIRN-2K 编号登记在册。本站不托管、不分发任何源码，仅索引公开链接。",
     indexTitle: "目录",
     guide: "PR.md · 提交规范",
     rules: "认证规则与分级",
@@ -512,6 +529,7 @@ const zh: Copy = {
     translated: "译自仓库原始简介。",
     noteLabel: "备案备注",
     type: "类型",
+    family: "谱系",
     tier: "认证等级",
     license: "许可证",
     owner: "所有者",
@@ -542,10 +560,10 @@ const zh: Copy = {
     crumb: "认证规则",
     kicker: "Charter / v1.0",
     title: "认证规则",
-    desc: "一份关于“ARTEX 衍生项目”的公开登记约定：怎么算、怎么分级、怎么编号、怎么更正。",
+    desc: "一份关于“ARTEX 谱系”的公开登记约定：怎么算、怎么分级、怎么编号、怎么更正。",
     s1: {
       title: "一、这是什么",
-      p1: "ARTEX 是 2026 年百度“agent+”攻防挑战赛的冠军项目，一套由 LLM 多智能体驱动的自主渗透测试系统，以 AGPL-3.0 开源。2026 年 10 月，上游仓库 `Autumn-27/ARTEX` 从 GitHub 删除，公开源码停在 v0.3.15 前后。ARTEX 本身也是二开：它由 Cairn 框架 `oritera/Cairn`（AGPL-3.0）衍变而来，所以 Cairn 自身的 fork 与二开也一并盯着。",
+      p1: "ARTEX 是 2026 年百度“agent+”攻防挑战赛的冠军项目，一套由 LLM 多智能体驱动的自主渗透测试系统，以 AGPL-3.0 开源。2026 年 10 月，上游仓库 `Autumn-27/ARTEX` 从 GitHub 删除，公开源码停在 v0.3.15 前后。ARTEX 本身也是二开：它由 Cairn 框架 `oritera/Cairn`（AGPL-3.0）衍变而来，所以 Cairn 自身的 fork 与二开也登记在同一本册子里，编号使用 `CAIRN-2K` 系列。",
       p2: "源码没有消失。它以 fork、转存、镜像、汉化、英化、韩化、换肤、加装武器库的方式继续扩散，在几周内长出上百个仓库。其中一部分只是备份，一部分被改成了自己的产品，还有一部分被拿去做了没有授权前提的“攻防演练”。",
       p3: {
         pre: "本站做三件事：",
@@ -570,6 +588,7 @@ const zh: Copy = {
       labelSep: "：",
       items: [
         { label: "二开", text: "仓库名、简介或 README 表明基于 ARTEX 修改，包括改名换皮、加功能、重构、产品化。" },
+        { label: "Cairn 二开", text: "oritera/Cairn 的 fork 与明确基于 Cairn 的仓库，单独使用 CAIRN-2K 编号，分级规则相同。" },
         { label: "备份镜像", text: "未改动或仅转存的源码副本，用于确认上游删除后的源码流向。" },
         { label: "防御研究", text: "检测规则、加固基线、蜜罐、镜像审计、漏洞分析、教学案例。" },
         { label: "周边工具", text: "MCP、插件、移动端封装、多机控制台、技能包。" },
@@ -580,7 +599,7 @@ const zh: Copy = {
     s4: {
       title: "四、编号规则",
       p1: {
-        pre: "编号形如 `ARTEX-2K-0042`。`2K` 取“二开”的谐音，`0042` 是登记序号。序号按收录时的 Stars 降序一次性分配，之后不因排名变化而改号——编号一旦发出，就跟着这个仓库；仓库下架则编号作废，不复用。",
+        pre: "编号形如 `ARTEX-2K-0042`。`2K` 取“二开”的谐音，`0042` 是登记序号。序号按收录时的 Stars 降序一次性分配，之后不因排名变化而改号——编号一旦发出，就跟着这个仓库；仓库下架则编号作废，不复用。Cairn 二开使用独立的 `CAIRN-2K-####` 编号系列，规则相同。",
       },
       p2: (date: string) =>
         `Stars、Forks、更新时间等字段来自 GitHub API，同步于 ${date}。数据快照存放在 \`data/repos.json\`，可通过 \`npm run sync\` 重新抓取（需 \`GITHUB_TOKEN\`）。`,
@@ -637,6 +656,8 @@ export const copy: Record<Lang, Copy> = { en, zh };
 
 /** 备注的英文版。键为 data/registry.json 里的中文原文，未命中则回落原文。 */
 export const noteEn: Record<string, string> = {
+  "ARTEX 所基于的上游框架，AGPL-3.0。": "The upstream framework ARTEX was built on. AGPL-3.0.",
+  "Agent Memory Atlas 的 Cairn 存档副本，非 fork。": "A Cairn archive copy made for the Agent Memory Atlas; not a fork.",
   "上游删除后的事实主干，AGPL-3.0。": "De facto mainline after the upstream takedown. AGPL-3.0.",
   "下游分叉最密集的国际化发行版。": "The localized distribution with the densest downstream forking.",
   "Autumn-27 开源版的持续维护分支。": "Continuously maintained branch of the Autumn-27 release.",
@@ -767,6 +788,8 @@ export const tagEn: Record<string, string> = {
   合并特性: "Merged features",
   攻击复盘: "Attack retrospective",
   测试: "Test",
+  框架: "Framework",
+  上游: "Upstream",
 };
 
 export function noteIn(lang: Lang, note: string | null): string | null {

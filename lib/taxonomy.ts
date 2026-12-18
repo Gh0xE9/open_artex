@@ -23,6 +23,21 @@ export const KINDS: Kind[] = [
   "index",
 ];
 
+/** 谱系：ARTEX 本体二开，以及其上游框架 Cairn 的二开 */
+export type Family = "artex" | "cairn";
+
+export const FAMILIES: Family[] = ["artex", "cairn"];
+
+/** 编号前缀判定谱系：CAIRN-2K-#### 属于 Cairn */
+export function familyOfId(id: string): Family {
+  return /^CAIRN-/i.test(id) ? "cairn" : "artex";
+}
+
+/** 列表 / 徽章里的短编号：ARTEX-2K-0014 → 2K-0014，CAIRN-2K-0001 → C2K-0001 */
+export function shortId(id: string): string {
+  return id.replace(/^ARTEX-2K-/, "2K-").replace(/^CAIRN-2K-/, "C2K-");
+}
+
 export type TierRef = { n: number; roman: string };
 
 /** 等级只保留序号与罗马数字，文字标签按语言取自 lib/copy.ts */

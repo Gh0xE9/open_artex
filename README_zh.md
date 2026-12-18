@@ -9,12 +9,12 @@ ARTEX 上游已于 2026 年 10 月从 GitHub 删除，源码却没有随之消�
 被改名、换皮、加装武器库，再以「自主 AI 渗透平台」的名义重新上线。这个站点把所有能找到的公开副本登记在册，
 并按改动深度授予 Ⅰ—Ⅴ 级认证。
 
-- **登记册**：276 个仓库，229 个二开，6.8 万+ Stars（快照 2026-12-17）
+- **登记册**：358 个仓库（ARTEX 谱系 301 个，Cairn 谱系 57 个），305 个二开，7.6 万+ Stars（快照 2026-12-18）
 - **认证详情**：每个条目一个编号、一枚 SVG 徽章、一段可引用的自述
 - **社区提交**：`data/submissions/*.json` + PR，合并后自动编号
 - **技术栈**：Next.js 16（App Router）· React 19 · TypeScript · 零 UI 依赖 · 纯 CSS
 - **语言**：默认英文，右上角 `EN / 中文` 切换；`?lang=zh` 可直接进中文
-- **血统**：ARTEX 本身也是二开——由 [Cairn 框架](https://github.com/oritera/Cairn)（oritera/Cairn，AGPL-3.0）衍变而来。Cairn 的二开同样在监控范围内：[fork 网络](https://github.com/oritera/Cairn/forks) · [GitHub 搜索](https://github.com/search?q=%22oritera%2FCairn%22&type=repositories&s=updated&o=desc)。
+- **血统**：ARTEX 本身也是二开——由 [Cairn 框架](https://github.com/oritera/Cairn)（oritera/Cairn，AGPL-3.0）衍变而来。Cairn 自己的 fork 与二开已纳入同一登记册，使用 `CAIRN-2K-####` 编号，来源为 [fork 网络](https://github.com/oritera/Cairn/forks) 与 [GitHub 搜索](https://github.com/search?q=%22oritera%2FCairn%22&type=repositories&s=updated&o=desc)。
 
 ## 本地运行
 
@@ -73,8 +73,10 @@ node scripts/intake.mjs 1        # 也接受完整 Issue 链接
 # 未登记 -> 抓 Stars / 语言 / 许可证，写入条目并分配编号
 ```
 
-等级从不自动判定：脚本只写一个保守的默认值，由人来复核。编号（`ARTEX-2K-0001` 起）在首次分配时写入
-`data/ids.json`，此后不再变动；条目下架时编号作废留档，不回收复用。
+等级从不自动判定：脚本只写一个保守的默认值，由人来复核。编号在首次分配时写入 `data/ids.json`，
+此后不再变动；条目下架时编号作废留档，不回收复用。编号分两个系列：ARTEX 谱系用 `ARTEX-2K-####`，
+上游 Cairn 框架的二开用 `CAIRN-2K-####`（抓取 Cairn 的 fork 网络以及 `"oritera/Cairn" fork:true`
+搜索）。每个条目都带 `family` 字段（`artex` 或 `cairn`）。
 
 ## 提交方式
 

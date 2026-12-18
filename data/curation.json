@@ -1270,5 +1270,24 @@
    "英文"
   ],
   "note": null
+ },
+ "oritera/Cairn": {
+  "family": "cairn",
+  "kind": "upstream",
+  "tier": 0,
+  "tags": [
+   "框架",
+   "上游"
+  ],
+  "note": "ARTEX 所基于的上游框架，AGPL-3.0。"
+ },
+ "agent-memory-atlas-archive/oritera--Cairn": {
+  "family": "cairn",
+  "kind": "mirror",
+  "tier": 0,
+  "tags": [
+   "非 fork 镜像"
+  ],
+  "note": "Agent Memory Atlas 的 Cairn 存档副本，非 fork。"
  }
 }

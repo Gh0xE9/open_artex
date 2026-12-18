@@ -71,6 +71,10 @@ export function CertView({
             <dd>{c.kinds[repo.kind]}</dd>
           </div>
           <div>
+            <dt>{t.family}</dt>
+            <dd>{c.families[repo.family]}</dd>
+          </div>
+          <div>
             <dt>{t.tier}</dt>
             <dd>{tierLabel ?? t.notRatedFor(c.kinds[repo.kind])}</dd>
           </div>

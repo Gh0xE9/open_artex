@@ -20,13 +20,18 @@ export type HomeData = {
   stars: number;
   attributed: number;
   attributedForks: number;
+  /** ARTEX 谱系口径：首屏序言与声明里的统计不混入 Cairn 谱系 */
+  artexTotal: number;
+  artexForks: number;
+  cairnTotal: number;
+  lastId: string;
   syncedAt: string;
   tierCounts: number[];
 };
 
 export function HomeView({ data, repos }: { data: HomeData; repos: Repo[] }) {
   const { c } = useI18n();
-  const lastId = String(data.total).padStart(4, "0");
+  const lastId = data.lastId;
 
   return (
     <>
@@ -41,7 +46,7 @@ export function HomeView({ data, repos }: { data: HomeData; repos: Repo[] }) {
               </h1>
               <p className="hero-sub">{c.hero.sub(lastId)}</p>
               <p className="hero-lead">
-                <Seg s={c.hero.lead1(data.total)} />
+                <Seg s={c.hero.lead1(data.artexTotal)} />
               </p>
               <p className="hero-lead">
                 <Seg s={c.hero.lead2} />
@@ -56,7 +61,7 @@ export function HomeView({ data, repos }: { data: HomeData; repos: Repo[] }) {
                 <a href={CAIRN_SEARCH} target="_blank" rel="noreferrer">
                   {c.hero.lineage.search}
                 </a>
-                {c.hero.lineage.post}
+                {c.hero.lineage.post(data.cairnTotal)}
               </p>
             </div>
 
@@ -140,9 +145,9 @@ export function HomeView({ data, repos }: { data: HomeData; repos: Repo[] }) {
             <p>
               <Seg
                 s={c.statement.p2(
-                  data.forks,
+                  data.artexForks,
                   data.attributedForks,
-                  data.forks - data.attributedForks,
+                  data.artexForks - data.attributedForks,
                 )}
               />
             </p>

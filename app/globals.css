@@ -810,6 +810,21 @@ table.registry td:last-child {
   color: var(--ink);
 }
 
+.family-chip {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 4px;
+  font-family: var(--mono);
+  font-size: 9px;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--seal);
+  border: 1px solid #dcc3bd;
+  border-radius: 1px;
+  vertical-align: 1px;
+}
+
 .tier {
   display: flex;
   align-items: baseline;

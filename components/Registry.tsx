@@ -5,13 +5,14 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useI18n } from "@/components/LangProvider";
 import type { Repo } from "@/lib/data";
-import { type Kind, tierOf } from "@/lib/taxonomy";
+import { type Family, type Kind, shortId, tierOf } from "@/lib/taxonomy";
 
-type FilterKey = "all" | "fork" | "core" | "mirror" | "defense" | "tool";
+type FilterKey = "all" | "fork" | "cairn" | "core" | "mirror" | "defense" | "tool";
 
-const FILTERS: { key: FilterKey; kinds: Kind[] }[] = [
+const FILTERS: { key: FilterKey; kinds: Kind[]; family?: Family }[] = [
   { key: "all", kinds: [] },
   { key: "fork", kinds: ["fork"] },
+  { key: "cairn", kinds: [], family: "cairn" },
   { key: "core", kinds: ["upstream", "distribution"] },
   { key: "mirror", kinds: ["mirror"] },
   { key: "defense", kinds: ["defense"] },
@@ -35,7 +36,8 @@ export function Registry({ repos }: { repos: Repo[] }) {
     const f = FILTERS.find((x) => x.key === filter)!;
     const q = query.trim().toLowerCase();
     let list = repos;
-    if (f.kinds.length) list = list.filter((r) => f.kinds.includes(r.kind));
+    if (f.family) list = list.filter((r) => r.family === f.family);
+    else if (f.kinds.length) list = list.filter((r) => f.kinds.includes(r.kind));
     if (q) {
       list = list.filter((r) =>
         [r.name, r.repo, r.desc, r.descEn ?? "", r.owner, r.tags.join(" "), r.note ?? ""]
@@ -63,9 +65,11 @@ export function Registry({ repos }: { repos: Repo[] }) {
       <div className="controls">
         <div className="tabs">
           {FILTERS.map((f) => {
-            const n = f.kinds.length
-              ? repos.filter((r) => f.kinds.includes(r.kind)).length
-              : repos.length;
+            const n = f.family
+              ? repos.filter((r) => r.family === f.family).length
+              : f.kinds.length
+                ? repos.filter((r) => f.kinds.includes(r.kind)).length
+                : repos.length;
             return (
               <button
                 key={f.key}
@@ -129,7 +133,7 @@ export function Registry({ repos }: { repos: Repo[] }) {
               return (
                 <tr key={r.id} className="row" onClick={() => router.push(`/p/${r.id}`)}>
                   <td className="col-id">
-                    <span className="cert-id">{r.id.replace("ARTEX-2K-", "2K-")}</span>
+                    <span className="cert-id">{shortId(r.id)}</span>
                   </td>
                   <td className="col-proj">
                     <Link href={`/p/${r.id}`} className="p-name">
@@ -142,9 +146,15 @@ export function Registry({ repos }: { repos: Repo[] }) {
                         title={r.attribution ? t.attrYes : t.attrNo}
                       />
                       {r.repo}
+                      {r.family === "cairn" ? (
+                        <span className="family-chip" data-family="cairn">
+                          {c.families.cairn}
+                        </span>
+                      ) : null}
                     </div>
                     <div className="p-mobile">
                       <span>{c.kinds[r.kind]}</span>
+                      {r.family === "cairn" ? <span>· {c.families.cairn}</span> : null}
                       {r.kind === "fork" && tier && tierText ? (
                         <span>
                           · <span className="tier-roman">{tier.roman}</span> {tierText.label}

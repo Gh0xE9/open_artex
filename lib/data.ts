@@ -1,9 +1,9 @@
 import reposJson from "@/data/registry.json";
 import metaJson from "@/data/meta.json";
 import descEnJson from "@/data/desc-en.json";
-import type { Kind } from "@/lib/taxonomy";
+import type { Family, Kind } from "@/lib/taxonomy";
 
-export type { Kind };
+export type { Family, Kind };
 
 export type Repo = {
   id: string;
@@ -19,6 +19,7 @@ export type Repo = {
   created: string;
   updated: string;
   topics: string[];
+  family: Family;
   kind: Kind;
   tier: number;
   tags: string[];
@@ -50,8 +51,11 @@ export function descEnOf(desc: string | null | undefined): string | null {
   return DESC_EN[norm(desc)] ?? null;
 }
 
-export const repos: Repo[] = (reposJson as Repo[]).map((r) => ({
+export const repos: Repo[] = (
+  reposJson as (Omit<Repo, "descEn" | "family"> & { family?: Family })[]
+).map((r) => ({
   ...r,
+  family: r.family === "cairn" ? "cairn" : "artex",
   descEn: descEnOf(r.desc),
 }));
 export const meta = metaJson as Meta;
@@ -67,7 +71,11 @@ export const stats = {
   forks: countByKind("fork"),
   stars: repos.reduce((s, r) => s + r.stars, 0),
   attributed: repos.filter((r) => r.attribution).length,
-  /** 二开项目中在简介里标注了上游来源的数量 */
-  attributedForks: repos.filter((r) => r.kind === "fork" && r.attribution).length,
+  /** ARTEX 二开项目中在简介里标注了上游来源的数量 */
+  attributedForks: repos.filter((r) => r.family === "artex" && r.kind === "fork" && r.attribution).length,
+  artexTotal: repos.filter((r) => r.family === "artex").length,
+  artexForks: repos.filter((r) => r.family === "artex" && r.kind === "fork").length,
+  cairnTotal: repos.filter((r) => r.family === "cairn").length,
+  cairnForks: repos.filter((r) => r.family === "cairn" && r.kind === "fork").length,
   syncedAt: meta.syncedAt,
 };

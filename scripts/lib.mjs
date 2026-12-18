@@ -15,6 +15,8 @@ const read = (p, fb) => {
 };
 
 const SIGN = /upstream|fork|agpl|autumn-27|基于|上游|二次开发|二开|派生|衍生|来源|source/i;
+const PREFIXES = { artex: "ARTEX-2K", cairn: "CAIRN-2K" };
+const normalizeFamily = (f) => (f === "cairn" ? "cairn" : "artex");
 
 export function mergeRegistry() {
   const snapshot = read(path.join(DATA, "repos.json"), {});
@@ -46,6 +48,7 @@ export function mergeRegistry() {
       created: "",
       updated: "",
       topics: [],
+      family: "artex",
       kind: "fork",
       tier: 1,
       tags: [],
@@ -55,6 +58,7 @@ export function mergeRegistry() {
     byRepo.set(key, {
       ...prev,
       desc: s.desc ?? prev.desc,
+      family: normalizeFamily(s.family ?? prev.family),
       kind: s.kind ?? prev.kind,
       tier: s.tier ?? prev.tier,
       tags: s.tags ?? prev.tags,
@@ -72,11 +76,13 @@ export function mergeRegistry() {
     });
   }
 
-  const all = [...byRepo.values()];
-  let max = 0;
+  const all = [...byRepo.values()].map((r) => ({ ...r, family: normalizeFamily(r.family) }));
+  // 两个谱系各自独立递增：ARTEX-2K-#### 与 CAIRN-2K-####
+  const maxByPrefix = new Map();
   for (const id of Object.values(ids)) {
-    const n = Number(String(id).split("-").pop());
-    if (Number.isFinite(n)) max = Math.max(max, n);
+    const m = /^(.*)-(\d+)$/.exec(String(id));
+    if (!m) continue;
+    maxByPrefix.set(m[1], Math.max(maxByPrefix.get(m[1]) ?? 0, Number(m[2])));
   }
 
   // 新条目按星级插队分配编号（已有编号不动）
@@ -84,8 +90,10 @@ export function mergeRegistry() {
     .filter((r) => !ids[r.repo])
     .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0) || a.repo.localeCompare(b.repo));
   for (const r of pending) {
-    max += 1;
-    ids[r.repo] = `ARTEX-2K-${String(max).padStart(4, "0")}`;
+    const prefix = PREFIXES[r.family] ?? PREFIXES.artex;
+    const next = (maxByPrefix.get(prefix) ?? 0) + 1;
+    maxByPrefix.set(prefix, next);
+    ids[r.repo] = `${prefix}-${String(next).padStart(4, "0")}`;
   }
 
   for (const r of all) {
@@ -107,6 +115,10 @@ export function mergeRegistry() {
   meta.total = all.length;
   meta.forks = all.filter((r) => r.kind === "fork").length;
   meta.stars = all.reduce((s, r) => s + (r.stars ?? 0), 0);
+  meta.families = {
+    artex: all.filter((r) => r.family === "artex").length,
+    cairn: all.filter((r) => r.family === "cairn").length,
+  };
   fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
 
   return { total: all.length, added: pending.length };

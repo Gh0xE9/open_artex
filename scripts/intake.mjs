@@ -80,7 +80,13 @@ const repoLower = repo.toLowerCase();
 
 const kindRaw = section(body, ["Type", "类型"]);
 const kind = KIND_MAP.find(([re]) => re.test(kindRaw))?.[1] ?? "fork";
-const why = section(body, ["Why it counts as ARTEX-related", "为什么算 ARTEX 相关"]);
+const why = section(body, [
+  "Why it counts as a derivative",
+  "Why it counts as ARTEX-related",
+  "为什么算 ARTEX 相关",
+  "为什么算相关",
+]);
+const lineageRaw = section(body, ["Lineage", "谱系"]);
 const change = section(body, ["What changed relative to upstream", "相对上游改了什么"]);
 
 // 1) Already listed? Hand back the existing number.
@@ -95,9 +101,16 @@ if (hit) {
 
 // 2) New: fetch metadata.
 const gh = await api(`https://api.github.com/repos/${repo}`);
+const family =
+  /cairn/i.test(lineageRaw) ||
+  /oritera[\s/_.-]*cairn/i.test(gh.description ?? "") ||
+  (gh.parent?.full_name ?? "").toLowerCase() === "oritera/cairn"
+    ? "cairn"
+    : "artex";
 const entry = {
   repo,
   url: `https://github.com/${repo}`,
+  family,
   kind,
   tier: kind === "fork" ? 3 : 1,
   desc: (gh.description ?? "").trim(),

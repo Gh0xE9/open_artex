@@ -13,14 +13,21 @@ export function badgeSrc(id: string, lang: Lang = "en"): string {
   return `${SITE_URL}/badge/${id}.svg${lang === "zh" ? "?lang=zh" : ""}`;
 }
 
+/** 徽章替代文字：Cairn 谱系用 CAIRN 前缀的编号 */
+function badgeAlt(id: string, lang: Lang): string {
+  const cairn = /^CAIRN-/i.test(id);
+  if (lang === "zh") return cairn ? "CAIRN 二开认证" : "ARTEX 二开认证";
+  return cairn ? "CAIRN Derivative Registry" : "ARTEX Derivative Registry";
+}
+
 /** 徽章 Markdown 片段（可直接贴进 README） */
 export function badgeMarkdown(id: string, lang: Lang = "en"): string {
-  const alt = lang === "zh" ? "ARTEX 二开认证" : "ARTEX Derivative Registry";
+  const alt = badgeAlt(id, lang);
   return `[![${alt}](${badgeSrc(id, lang)})](${SITE_URL}/p/${id})`;
 }
 
 /** 徽章 HTML 片段 */
 export function badgeHtml(id: string, lang: Lang = "en"): string {
-  const alt = lang === "zh" ? "ARTEX 二开认证" : "ARTEX Derivative Registry";
+  const alt = badgeAlt(id, lang);
   return `<a href="${SITE_URL}/p/${id}"><img src="${badgeSrc(id, lang)}" alt="${alt}" /></a>`;
 }

@@ -49,9 +49,10 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1554,
+  "stars": 1577,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-17"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "LeonHauck/ArtExtreme",
@@ -79,9 +80,10 @@
  },
  {
   "repo": "ericjuta/artexpot-rs",
-  "stars": 5,
+  "stars": 6,
   "desc": "Formally verified Rust defensive deception stack and self-hosted web Shield (TLA+ / everystate)",
-  "seenAt": "2026-12-13"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "0xnookie/artexpot",
@@ -145,9 +147,10 @@
  },
  {
   "repo": "daoanh123/artexx",
-  "stars": 0,
+  "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-16"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "YWYT9698/TEAMFORCE-ARTEX1",
@@ -159,7 +162,8 @@
   "repo": "arojasurru1/ArtExplorer_RojasUrrutiaAitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-13"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "stak-k/ArtExplorer",
@@ -177,7 +181,8 @@
   "repo": "artinahrari89/Artexis",
   "stars": 0,
   "desc": "all my websites project will be here",
-  "seenAt": "2026-12-14"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "Artexis10/Artexis10",
@@ -195,7 +200,8 @@
   "repo": "eliafurl/ArtExhibitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-17"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "nextzeroinc/ArtexPot",
@@ -219,24 +225,34 @@
   "repo": "leelsey-labs/artexboard",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-17"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-17"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "Vesperovski/ARTextBenchmark",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-17"
+  "seenAt": "2026-12-18",
+  "family": "artex"
  },
  {
   "repo": "madneal/artext",
   "stars": 1,
   "desc": "It is the the reading notes of the method of programming",
   "seenAt": "2026-12-16"
+ },
+ {
+  "repo": "lastone1999/humansec",
+  "family": "cairn",
+  "stars": 1,
+  "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
+  "seenAt": "2026-12-18"
  }
 ]

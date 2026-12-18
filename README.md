@@ -11,12 +11,12 @@ circulates as v0.3.15 across dozens of repositories, renamed, reskinned and weap
 catalogues every public copy we could find and grades each one Ⅰ–Ⅴ by how far it drifted from the
 original.
 
-- **Registry**: 276 repositories, 229 derivatives, 68k+ stars (snapshot 2026-12-17)
+- **Registry**: 358 repositories — 301 in the ARTEX lineage, 57 in the Cairn lineage — 305 derivatives, 76k+ stars (snapshot 2026-12-18)
 - **Certificate pages**: one number, one SVG badge, one quotable description per entry
 - **Community submissions**: `data/submissions/*.json` + PR, numbered on merge
 - **Stack**: Next.js 16 (App Router) · React 19 · TypeScript · no UI dependencies · plain CSS
 - **Languages**: English by default, Chinese one click away (`EN / 中文` in the header)
-- **Lineage**: ARTEX is itself a derivative — it grew out of the Cairn framework ([oritera/Cairn](https://github.com/oritera/Cairn), AGPL-3.0). Cairn's own derivatives are watched via its [fork network](https://github.com/oritera/Cairn/forks) and [GitHub search](https://github.com/search?q=%22oritera%2FCairn%22&type=repositories&s=updated&o=desc).
+- **Lineage**: ARTEX is itself a derivative — it grew out of the Cairn framework ([oritera/Cairn](https://github.com/oritera/Cairn), AGPL-3.0). Cairn's own forks and derivatives are catalogued in the same registry under `CAIRN-2K-####` numbers, pulled from its [fork network](https://github.com/oritera/Cairn/forks) and [GitHub search](https://github.com/search?q=%22oritera%2FCairn%22&type=repositories&s=updated&o=desc).
 
 ## Run it
 
@@ -76,8 +76,10 @@ node scripts/intake.mjs 1        # also accepts a full issue URL
 ```
 
 Tier is never assigned automatically: the script writes a conservative default and a human reviews it.
-Numbers (`ARTEX-2K-0001` …) are written to `data/ids.json` on first assignment, never renumbered, and
-retired rather than reused when an entry is removed.
+Numbers are written to `data/ids.json` on first assignment, never renumbered, and retired rather than
+reused when an entry is removed. There are two series: `ARTEX-2K-####` for the ARTEX lineage and
+`CAIRN-2K-####` for derivatives of the upstream Cairn framework (its fork network plus the
+`"oritera/Cairn" fork:true` search). Each entry carries a `family` field (`artex` or `cairn`).
 
 ## Submitting
 
