@@ -1,0 +1,14 @@
+{
+  "repo": "juhanimerilehto/artex-lite",
+  "url": "https://github.com/juhanimerilehto/artex-lite",
+  "kind": "fork",
+  "tier": 4,
+  "desc": "Single-binary agentic security-testing tool rebuilt from ARTEX: planner, gated worker, scope gate, findings kept only with recorded traffic as proof. No Docker, PostgreSQL or Node.",
+  "note": "Rewritten from BaaRai/ARTEX (613ae14) as a single Go binary on SQLite; drops Docker, PostgreSQL and the Node web UI, keeps the planner/worker intent loop behind a scope gate.",
+  "tags": [
+    "重构",
+    "英文"
+  ],
+  "evidence": "https://github.com/juhanimerilehto/artex-lite/blob/main/NOTICE.md",
+  "submittedBy": "juhanimerilehto"
+}
