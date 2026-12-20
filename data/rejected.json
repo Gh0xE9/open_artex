@@ -49,16 +49,17 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1598,
+  "stars": 1611,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
   "repo": "LeonHauck/ArtExtreme",
   "stars": 0,
   "desc": "App de agendamento para o estúdio de tatuagem ArtExtreme , com simulador de orçamento em um corpo 3D interativo.",
-  "seenAt": "2026-12-05"
+  "seenAt": "2026-12-20",
+  "family": "artex"
  },
  {
   "repo": "prajvis/pArtex",
@@ -82,7 +83,7 @@
   "repo": "ericjuta/artexpot-rs",
   "stars": 6,
   "desc": "Formally verified Rust defensive deception stack and self-hosted web Shield (TLA+ / everystate)",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
@@ -149,7 +150,7 @@
   "repo": "daoanh123/artexx",
   "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
@@ -162,7 +163,7 @@
   "repo": "arojasurru1/ArtExplorer_RojasUrrutiaAitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
@@ -200,7 +201,7 @@
   "repo": "eliafurl/ArtExhibitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
@@ -219,21 +220,21 @@
   "repo": "yjain146/Artexpo",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
   "repo": "leelsey-labs/artexboard",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-19",
+  "seenAt": "2026-12-20",
   "family": "artex"
  },
  {
@@ -254,20 +255,20 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-19"
+  "seenAt": "2026-12-20"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
   "family": "artex",
   "stars": 0,
   "desc": "Malika Nurmagambetova Object-programming project #1",
-  "seenAt": "2026-12-19"
+  "seenAt": "2026-12-20"
  },
  {
   "repo": "rockerroblox/artexpot-merged",
   "family": "artex",
   "stars": 0,
   "desc": "Two-layer honeypot framework for AI pentest agents: web-deception profiling layer (canary provenance, IP blocking, prompt-injection channels, tarpit) merged with ArtexPot's agent code-execution honeypots",
-  "seenAt": "2026-12-19"
+  "seenAt": "2026-12-20"
  }
 ]
