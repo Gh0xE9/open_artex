@@ -49,16 +49,16 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1611,
+  "stars": 1629,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-20",
+  "seenAt": "2026-12-21",
   "family": "artex"
  },
  {
   "repo": "LeonHauck/ArtExtreme",
   "stars": 0,
   "desc": "App de agendamento para o estúdio de tatuagem ArtExtreme , com simulador de orçamento em um corpo 3D interativo.",
-  "seenAt": "2026-12-20",
+  "seenAt": "2026-12-21",
   "family": "artex"
  },
  {
@@ -201,7 +201,7 @@
   "repo": "eliafurl/ArtExhibitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-20",
+  "seenAt": "2026-12-21",
   "family": "artex"
  },
  {
@@ -234,7 +234,7 @@
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-20",
+  "seenAt": "2026-12-21",
   "family": "artex"
  },
  {
@@ -255,14 +255,14 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-20"
+  "seenAt": "2026-12-21"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
   "family": "artex",
   "stars": 0,
   "desc": "Malika Nurmagambetova Object-programming project #1",
-  "seenAt": "2026-12-20"
+  "seenAt": "2026-12-21"
  },
  {
   "repo": "rockerroblox/artexpot-merged",
@@ -270,5 +270,26 @@
   "stars": 0,
   "desc": "Two-layer honeypot framework for AI pentest agents: web-deception profiling layer (canary provenance, IP blocking, prompt-injection channels, tarpit) merged with ArtexPot's agent code-execution honeypots",
   "seenAt": "2026-12-20"
+ },
+ {
+  "repo": "leinadroy/ArtexClone",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-21"
+ },
+ {
+  "repo": "zimsnice95-tech/myArtex",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-21"
+ },
+ {
+  "repo": "Artexproject/Artexrep",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-21"
  }
 ]

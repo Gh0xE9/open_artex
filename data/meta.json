@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20",
+  "syncedAt": "2026-12-21",
   "upstream": "BaaRai/ARTEX",
   "queries": [
     "artex in:name,description",
@@ -11,11 +11,11 @@
     "forks oritera/Cairn",
     "repo oritera/Cairn"
   ],
-  "total": 420,
-  "forks": 362,
-  "stars": 79411,
+  "total": 456,
+  "forks": 394,
+  "stars": 80749,
   "families": {
-    "artex": 359,
-    "cairn": 61
+    "artex": 393,
+    "cairn": 63
   }
 }
