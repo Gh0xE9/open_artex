@@ -49,9 +49,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1648,
+  "stars": 1664,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-22",
+  "seenAt": "2026-12-23",
   "family": "artex"
  },
  {
@@ -65,7 +65,7 @@
   "repo": "prajvis/pArtex",
   "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-22",
+  "seenAt": "2026-12-23",
   "family": "artex"
  },
  {
@@ -125,9 +125,10 @@
  },
  {
   "repo": "Fishman-free/artex4chinese",
-  "stars": 2,
+  "stars": 3,
   "desc": "",
-  "seenAt": "2026-12-09"
+  "seenAt": "2026-12-23",
+  "family": "artex"
  },
  {
   "repo": "sosobang2024/artex21448",
@@ -196,14 +197,14 @@
   "repo": "ikeda042/ArtexPot",
   "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-22",
+  "seenAt": "2026-12-23",
   "family": "artex"
  },
  {
   "repo": "eliafurl/ArtExhibitor",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-22",
+  "seenAt": "2026-12-23",
   "family": "artex"
  },
  {
@@ -236,7 +237,7 @@
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-22",
+  "seenAt": "2026-12-23",
   "family": "artex"
  },
  {
@@ -257,7 +258,7 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-22"
+  "seenAt": "2026-12-23"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
@@ -278,7 +279,7 @@
   "family": "artex",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-22"
+  "seenAt": "2026-12-23"
  },
  {
   "repo": "zimsnice95-tech/myArtex",
@@ -299,6 +300,13 @@
   "family": "artex",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-22"
+  "seenAt": "2026-12-23"
+ },
+ {
+  "repo": "Saos-EBB/ARTEXLight",
+  "family": "artex",
+  "stars": 0,
+  "desc": "Lean, file-chained web security checker for local LLMs: deterministic probes, model only judges evidence",
+  "seenAt": "2026-12-23"
  }
 ]
