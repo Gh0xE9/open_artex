@@ -49,9 +49,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1664,
+  "stars": 1687,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-23",
+  "seenAt": "2026-12-24",
   "family": "artex"
  },
  {
@@ -65,7 +65,7 @@
   "repo": "prajvis/pArtex",
   "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-23",
+  "seenAt": "2026-12-24",
   "family": "artex"
  },
  {
@@ -237,7 +237,7 @@
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-23",
+  "seenAt": "2026-12-24",
   "family": "artex"
  },
  {
@@ -258,7 +258,7 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-23"
+  "seenAt": "2026-12-24"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
@@ -307,6 +307,27 @@
   "family": "artex",
   "stars": 0,
   "desc": "Lean, file-chained web security checker for local LLMs: deterministic probes, model only judges evidence",
-  "seenAt": "2026-12-23"
+  "seenAt": "2026-12-24"
+ },
+ {
+  "repo": "Tanishm02/artextract-practice",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-24"
+ },
+ {
+  "repo": "hobaaaa/artexoLanding",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-24"
+ },
+ {
+  "repo": "artex-x/daggerheart-su-companion",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-24"
  }
 ]
