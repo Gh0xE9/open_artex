@@ -49,9 +49,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1745,
+  "stars": 1761,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-26",
+  "seenAt": "2026-12-27",
   "family": "artex"
  },
  {
@@ -78,7 +78,8 @@
   "repo": "lemfraust/artext",
   "stars": 0,
   "desc": "Structured text styling and formatting with extensible rendering",
-  "seenAt": "2026-12-09"
+  "seenAt": "2026-12-27",
+  "family": "artex"
  },
  {
   "repo": "ericjuta/artexpot-rs",
@@ -237,7 +238,7 @@
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-26",
+  "seenAt": "2026-12-27",
   "family": "artex"
  },
  {
@@ -258,7 +259,7 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-26"
+  "seenAt": "2026-12-27"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
@@ -335,7 +336,7 @@
   "family": "artex",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-26"
+  "seenAt": "2026-12-27"
  },
  {
   "repo": "artexxik/artexxik.github.io",
@@ -343,5 +344,19 @@
   "stars": 0,
   "desc": "Artem Cheremenskii — Product Designer",
   "seenAt": "2026-12-26"
+ },
+ {
+  "repo": "evkerbs-netizen/artexo-web",
+  "family": "artex",
+  "stars": 0,
+  "desc": "ARTEXO Web Studio — website",
+  "seenAt": "2026-12-27"
+ },
+ {
+  "repo": "rayanxheikh26-cpu/artexora-caspianreport-map-skill",
+  "family": "artex",
+  "stars": 0,
+  "desc": "Sample prompts and docs for a Claude skill that turns a script into a CaspianReport-style 3D map animation. By Artexora Solutions.",
+  "seenAt": "2026-12-27"
  }
 ]
