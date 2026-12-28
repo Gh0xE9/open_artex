@@ -9,7 +9,8 @@
   "repo": "Numeracy0659/ARtext",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-11-28"
+  "seenAt": "2026-12-28",
+  "family": "artex"
  },
  {
   "repo": "GbrRmd/artexplorer",
@@ -49,9 +50,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1761,
+  "stars": 1784,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-27",
+  "seenAt": "2026-12-28",
   "family": "artex"
  },
  {
@@ -78,7 +79,7 @@
   "repo": "lemfraust/artext",
   "stars": 0,
   "desc": "Structured text styling and formatting with extensible rendering",
-  "seenAt": "2026-12-27",
+  "seenAt": "2026-12-28",
   "family": "artex"
  },
  {
@@ -259,7 +260,7 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-27"
+  "seenAt": "2026-12-28"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
@@ -322,7 +323,7 @@
   "family": "artex",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-26"
+  "seenAt": "2026-12-28"
  },
  {
   "repo": "artex-x/daggerheart-su-companion",
@@ -350,13 +351,20 @@
   "family": "artex",
   "stars": 0,
   "desc": "ARTEXO Web Studio — website",
-  "seenAt": "2026-12-27"
+  "seenAt": "2026-12-28"
  },
  {
   "repo": "rayanxheikh26-cpu/artexora-caspianreport-map-skill",
   "family": "artex",
   "stars": 0,
   "desc": "Sample prompts and docs for a Claude skill that turns a script into a CaspianReport-style 3D map animation. By Artexora Solutions.",
-  "seenAt": "2026-12-27"
+  "seenAt": "2026-12-28"
+ },
+ {
+  "repo": "ashun168/ARTEX112",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2026-12-28"
  }
 ]
