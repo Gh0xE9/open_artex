@@ -9,7 +9,7 @@
   "repo": "Numeracy0659/ARtext",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-29",
+  "seenAt": "2026-12-30",
   "family": "artex"
  },
  {
@@ -50,9 +50,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1823,
+  "stars": 1854,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-29",
+  "seenAt": "2026-12-30",
   "family": "artex"
  },
  {
@@ -66,7 +66,7 @@
   "repo": "prajvis/pArtex",
   "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-29",
+  "seenAt": "2026-12-30",
   "family": "artex"
  },
  {
@@ -237,9 +237,9 @@
  },
  {
   "repo": "Dimitrof04/ArtexExplorerCli",
-  "stars": 0,
+  "stars": 1,
   "desc": "",
-  "seenAt": "2026-12-27",
+  "seenAt": "2026-12-30",
   "family": "artex"
  },
  {
@@ -260,7 +260,7 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-29"
+  "seenAt": "2026-12-30"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
@@ -323,7 +323,7 @@
   "family": "artex",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-29"
+  "seenAt": "2026-12-30"
  },
  {
   "repo": "artex-x/daggerheart-su-companion",
@@ -370,15 +370,15 @@
  {
   "repo": "JoasASantos/NeuroArtex",
   "family": "artex",
-  "stars": 18,
+  "stars": 99,
   "desc": "Autonomous Red Team and Penetration Testing Platform",
-  "seenAt": "2026-12-29"
+  "seenAt": "2026-12-30"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton2",
   "family": "artex",
   "stars": 0,
   "desc": "Malika Nurmagambetova Object-programming project #2",
-  "seenAt": "2026-12-29"
+  "seenAt": "2026-12-30"
  }
 ]
