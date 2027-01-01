@@ -9,7 +9,7 @@
   "repo": "Numeracy0659/ARtext",
   "stars": 0,
   "desc": "",
-  "seenAt": "2026-12-31",
+  "seenAt": "2027-01-01",
   "family": "artex"
  },
  {
@@ -50,9 +50,9 @@
  },
  {
   "repo": "NebuSec/ArtexPot",
-  "stars": 1875,
+  "stars": 1889,
   "desc": "Honeypots that hack the hacking agent back",
-  "seenAt": "2026-12-31",
+  "seenAt": "2027-01-01",
   "family": "artex"
  },
  {
@@ -238,8 +238,8 @@
  {
   "repo": "Dimitrof04/ArtexExplorerCli",
   "stars": 1,
-  "desc": "",
-  "seenAt": "2026-12-31",
+  "desc": "It is a file explorer—much like others—that is highly customizable, compatible, and runs in a terminal",
+  "seenAt": "2027-01-01",
   "family": "artex"
  },
  {
@@ -260,7 +260,7 @@
   "family": "cairn",
   "stars": 1,
   "desc": "A AI general-purpose state-space search engine, validated first on autonomous penetration testing.",
-  "seenAt": "2026-12-31"
+  "seenAt": "2027-01-01"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton",
@@ -370,9 +370,9 @@
  {
   "repo": "JoasASantos/NeuroArtex",
   "family": "artex",
-  "stars": 126,
+  "stars": 131,
   "desc": "Autonomous Red Team and Penetration Testing Platform",
-  "seenAt": "2026-12-31"
+  "seenAt": "2027-01-01"
  },
  {
   "repo": "MalikaNurmagambetova/ArtExhibiton2",
@@ -380,5 +380,26 @@
   "stars": 0,
   "desc": "Malika Nurmagambetova Object-programming project #2",
   "seenAt": "2026-12-30"
+ },
+ {
+  "repo": "saenel/ArtexFight",
+  "family": "artex",
+  "stars": 15,
+  "desc": "Defensive Go reverse proxy for detecting automated probes, diverting suspicious sessions into synthetic decoys, and reporting canary reuse.",
+  "seenAt": "2027-01-01"
+ },
+ {
+  "repo": "gokipon/ArtExhibition",
+  "family": "artex",
+  "stars": 0,
+  "desc": "",
+  "seenAt": "2027-01-01"
+ },
+ {
+  "repo": "Pa55go/ArtexPotPlus",
+  "family": "artex",
+  "stars": 1,
+  "desc": "",
+  "seenAt": "2027-01-01"
  }
 ]
