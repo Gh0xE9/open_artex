@@ -55,12 +55,13 @@ export function mergeRegistry() {
       note: null,
       attribution: false,
     };
+    const nextKind = s.kind ?? prev.kind;
     byRepo.set(key, {
       ...prev,
       desc: s.desc ?? prev.desc,
       family: normalizeFamily(s.family ?? prev.family),
-      kind: s.kind ?? prev.kind,
-      tier: s.tier ?? prev.tier,
+      kind: nextKind,
+      tier: s.tier ?? (nextKind === "fork" ? prev.tier : 0),
       tags: s.tags ?? prev.tags,
       note: s.note ?? prev.note,
       // 提交里可带一份仓库元数据快照（intake 抓的），省得等下一次 sync

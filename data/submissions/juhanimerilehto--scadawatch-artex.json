@@ -8,5 +8,19 @@
     "英文"
   ],
   "evidence": "https://github.com/juhanimerilehto/scadawatch-artex/blob/main/README.md",
-  "submittedBy": "juhanimerilehto"
+  "submittedBy": "juhanimerilehto",
+  "meta": {
+    "stars": 0,
+    "forks": 1,
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "created": "2026-12-06",
+    "updated": "2026-12-07",
+    "topics": [
+      "artex",
+      "ics-security",
+      "scada",
+      "security-testing"
+    ]
+  }
 }

@@ -790,6 +790,7 @@ export const tagEn: Record<string, string> = {
   测试: "Test",
   框架: "Framework",
   上游: "Upstream",
+  重构: "Rebuilt",
 };
 
 export function noteIn(lang: Lang, note: string | null): string | null {

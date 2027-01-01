@@ -6696,6 +6696,38 @@
   "attribution": false
  },
  {
+  "repo": "juhanimerilehto/artex-lite",
+  "name": "artex-lite",
+  "owner": "juhanimerilehto",
+  "url": "https://github.com/juhanimerilehto/artex-lite",
+  "desc": "Single-binary agentic security-testing tool rebuilt from ARTEX: planner, gated worker, scope gate, findings kept only with recorded traffic as proof. No Docker, PostgreSQL or Node.",
+  "stars": 1,
+  "forks": 0,
+  "lang": "Go",
+  "license": "AGPL-3.0",
+  "created": "2026-12-01",
+  "updated": "2026-12-17",
+  "topics": [
+   "artex",
+   "golang",
+   "llm-agents",
+   "pentesting",
+   "security-testing"
+  ],
+  "family": "artex",
+  "kind": "fork",
+  "tier": 4,
+  "tags": [
+   "重构",
+   "英文"
+  ],
+  "note": "Rewritten from BaaRai/ARTEX (613ae14) as a single Go binary on SQLite; drops Docker, PostgreSQL and the Node web UI, keeps the planner/worker intent loop behind a scope gate.",
+  "attribution": false,
+  "source": "https://github.com/juhanimerilehto/artex-lite/blob/main/NOTICE.md",
+  "submittedBy": "juhanimerilehto",
+  "id": "ARTEX-2K-0699"
+ },
+ {
   "repo": "julian80s/ARTEX",
   "name": "ARTEX",
   "owner": "julian80s",
@@ -12418,6 +12450,68 @@
   "note": null,
   "id": "ARTEX-2K-0344",
   "attribution": false
+ },
+ {
+  "repo": "juhanimerilehto/artex-lite-hornet",
+  "name": "artex-lite-hornet",
+  "owner": "juhanimerilehto",
+  "url": "https://github.com/juhanimerilehto/artex-lite-hornet",
+  "desc": "ARTEX Lite with a frozen scope: targets are declared and resolved once, then locked. Single static Go binary for authorized security testing.",
+  "stars": 0,
+  "forks": 0,
+  "lang": "Go",
+  "license": "AGPL-3.0",
+  "created": "2026-12-03",
+  "updated": "2026-12-10",
+  "topics": [
+   "artex",
+   "golang",
+   "llm-agents",
+   "pentesting",
+   "security-testing"
+  ],
+  "family": "artex",
+  "kind": "fork",
+  "tier": 4,
+  "tags": [
+   "重构",
+   "英文"
+  ],
+  "note": "ARTEX Lite (9fa505e) with a frozen scope boundary: targets are declared and resolved once, then no further DNS lookups.",
+  "attribution": false,
+  "source": "https://github.com/juhanimerilehto/artex-lite-hornet/blob/main/NOTICE.md",
+  "submittedBy": "juhanimerilehto",
+  "id": "ARTEX-2K-0711"
+ },
+ {
+  "repo": "juhanimerilehto/scadawatch-artex",
+  "name": "scadawatch-artex",
+  "owner": "juhanimerilehto",
+  "url": "https://github.com/juhanimerilehto/scadawatch-artex",
+  "desc": "Bridge from scadawatch to ARTEX Lite Hornet: turns ICS/SCADA priority hosts into a scoped, frozen-target testing engagement.",
+  "stars": 0,
+  "forks": 1,
+  "lang": "Go",
+  "license": "AGPL-3.0",
+  "created": "2026-12-06",
+  "updated": "2026-12-07",
+  "topics": [
+   "artex",
+   "ics-security",
+   "scada",
+   "security-testing"
+  ],
+  "family": "artex",
+  "kind": "tool",
+  "tier": 0,
+  "tags": [
+   "英文"
+  ],
+  "note": "Bridge that turns scadawatch ICS/SCADA priority results into a scoped artex-lite-hornet engagement; vendors artex-lite-hornet.",
+  "attribution": false,
+  "source": "https://github.com/juhanimerilehto/scadawatch-artex/blob/main/README.md",
+  "submittedBy": "juhanimerilehto",
+  "id": "ARTEX-2K-0712"
  },
  {
   "repo": "k10scarface/ARTEX",

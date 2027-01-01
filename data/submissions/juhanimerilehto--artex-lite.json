@@ -10,5 +10,20 @@
     "英文"
   ],
   "evidence": "https://github.com/juhanimerilehto/artex-lite/blob/main/NOTICE.md",
-  "submittedBy": "juhanimerilehto"
+  "submittedBy": "juhanimerilehto",
+  "meta": {
+    "stars": 1,
+    "forks": 0,
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "created": "2026-12-01",
+    "updated": "2026-12-17",
+    "topics": [
+      "artex",
+      "golang",
+      "llm-agents",
+      "pentesting",
+      "security-testing"
+    ]
+  }
 }

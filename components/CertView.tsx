@@ -20,7 +20,7 @@ export function CertView({
 }) {
   const { c, lang } = useI18n();
   const t = c.cert;
-  const tier = tierOf(repo.tier);
+  const tier = repo.kind === "fork" ? tierOf(repo.tier) : null;
   const tierText = tier ? c.tiers[tier.n - 1] : null;
   const note = noteIn(lang, repo.note);
   const desc = lang === "en" && repo.descEn ? repo.descEn : repo.desc;
