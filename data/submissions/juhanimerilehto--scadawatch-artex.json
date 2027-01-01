@@ -1,0 +1,12 @@
+{
+  "repo": "juhanimerilehto/scadawatch-artex",
+  "url": "https://github.com/juhanimerilehto/scadawatch-artex",
+  "kind": "tool",
+  "desc": "Bridge from scadawatch to ARTEX Lite Hornet: turns ICS/SCADA priority hosts into a scoped, frozen-target testing engagement.",
+  "note": "Bridge that turns scadawatch ICS/SCADA priority results into a scoped artex-lite-hornet engagement; vendors artex-lite-hornet.",
+  "tags": [
+    "英文"
+  ],
+  "evidence": "https://github.com/juhanimerilehto/scadawatch-artex/blob/main/README.md",
+  "submittedBy": "juhanimerilehto"
+}
