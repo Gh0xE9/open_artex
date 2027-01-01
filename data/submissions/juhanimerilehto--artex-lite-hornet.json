@@ -1,0 +1,14 @@
+{
+  "repo": "juhanimerilehto/artex-lite-hornet",
+  "url": "https://github.com/juhanimerilehto/artex-lite-hornet",
+  "kind": "fork",
+  "tier": 4,
+  "desc": "ARTEX Lite with a frozen scope: targets are declared and resolved once, then locked. Single static Go binary for authorized security testing.",
+  "note": "ARTEX Lite (9fa505e) with a frozen scope boundary: targets are declared and resolved once, then no further DNS lookups.",
+  "tags": [
+    "重构",
+    "英文"
+  ],
+  "evidence": "https://github.com/juhanimerilehto/artex-lite-hornet/blob/main/NOTICE.md",
+  "submittedBy": "juhanimerilehto"
+}
